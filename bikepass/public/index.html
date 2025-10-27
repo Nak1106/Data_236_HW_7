@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BikePass Optimizer | ReAct Agent</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>BIKE‑SHARE PASS OPTIMIZER</h1>
+
+  <section class="controls">
+    <label>
+      Trips CSV
+      <input type="file" id="csv" accept=".csv" />
+    </label>
+    <label>
+      Pricing URL
+      <input type="url" id="pricingUrl" placeholder="https://citibikenyc.com/pricing" value="https://citibikenyc.com/pricing" />
+    </label>
+    <label>
+      City
+      <select id="city">
+        <option>NYC</option>
+        <option>Chicago</option>
+        <option>BayArea</option>
+        <option>DC</option>
+      </select>
+    </label>
+    <button id="runBtn">Run Analysis</button>
+  </section>
+
+  <section class="grid">
+    <div class="panel" id="timeline">
+      <h2>Agent Timeline</h2>
+      <div id="log"></div>
+    </div>
+    <div class="panel" id="results">
+      <h2>Analysis Results</h2>
+      <div id="summary"></div>
+      <div id="costs"></div>
+      <div id="weekly"></div>
+      <div id="citations"></div>
+      <div id="metrics"></div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
